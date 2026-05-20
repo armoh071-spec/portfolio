@@ -1,0 +1,31 @@
+nav{
+    background-color: blueviolet;
+    text-align: right;
+}
+body{
+
+    background-color: floralwhite;
+}
+footer{
+    background-color: khaki;
+}
+.card{
+    display:flex;
+    width:100%;
+    align-items: center;
+}
+.projcard1{
+    background-color: azure;
+    float: left;
+    width: 30%;
+    height: 200px;
+    margin: 10px;
+}
+.projcard2{
+    background-color: aliceblue;
+    float: right;
+    width: 30%;
+    height: 200px;
+    margin: 10px;
+
+}
